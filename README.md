@@ -10,7 +10,7 @@ This repository hosts manuscripts establishing tight dimension-free oracle compl
 
 ### 1. Exact Gradient and Exact Hessian Oracles
 - **PDF:** [`paper1_exact_hessian.pdf`](./paper1_exact_hessian.pdf)
-- **Title:** *Closing the Gradient–Hessian Query Complexity of Smooth Nonconvex Optimization on* $\mathcal{F}_d(\Delta, L_1, L_2)$
+- **Title:** *Closing the Gradient–Hessian Query Complexity of Smooth Nonconvex Optimization*
 - **Main Result:** Under independent hard budgets of $N_1$ first-order queries and $N_2$ exact second-order queries, up to universal constants and with no logarithmic factors, the optimal dimension-free first-order query complexity for $1 \le N_2 \lesssim \Delta L_2^{1/2}\varepsilon^{-3/2}$ is
 
 $$
