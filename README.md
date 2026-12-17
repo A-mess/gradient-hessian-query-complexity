@@ -1,6 +1,6 @@
 # Gradient–Hessian Query Complexity of Smooth Nonconvex Optimization
 
-**Author:** Qiyuan Chen (The University of Hong Kong, `cqynvd@gmail.com`)
+**Author:** Qiyuan Chen (The University of Hong Kong, `qiyuanchen@connect.hku.hk`)
 
 This repository hosts manuscripts establishing tight dimension-free oracle complexity bounds for finding $\varepsilon$-stationary points ($\lVert \nabla g(\hat{x}) \rVert \le \varepsilon$) of smooth nonconvex functions in $\mathcal{F}_d(\Delta, L_1, L_2)$—the class of twice continuously differentiable functions with initial suboptimality gap $\Delta$, $L_1$-Lipschitz gradient, and $L_2$-Lipschitz Hessian—under hybrid first- and second-order oracle access.
 
